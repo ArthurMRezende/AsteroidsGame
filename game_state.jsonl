@@ -1,6 +1,7 @@
-{"timestamp": "18:39:05.402", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 5.7}}
-{"timestamp": "18:39:07.326", "elapsed_s": 3, "frame": 120, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": -42.3}}
-{"timestamp": "18:39:09.252", "elapsed_s": 5, "frame": 180, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": -236.7}}
-{"timestamp": "18:39:11.176", "elapsed_s": 7, "frame": 240, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 25.5}}
-{"timestamp": "18:39:13.103", "elapsed_s": 9, "frame": 300, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": -63.6}}
-{"timestamp": "18:39:15.030", "elapsed_s": 11, "frame": 360, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": -36.9}}
+{"timestamp": "18:45:36.673", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [582.16, 377.38], "vel": [0.0, 0.0], "rad": 20, "rot": 179.4}}
+{"timestamp": "18:45:38.602", "elapsed_s": 3, "frame": 120, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [607.63, 286.81], "vel": [0.0, 0.0], "rad": 20, "rot": 11.1}}
+{"timestamp": "18:45:40.526", "elapsed_s": 5, "frame": 180, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [561.74, 307.01], "vel": [0.0, 0.0], "rad": 20, "rot": 231.9}}
+{"timestamp": "18:45:45.379", "elapsed_s": 10, "frame": 240, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [546.3, 331.36], "vel": [0.0, 0.0], "rad": 20, "rot": 547.5}}
+{"timestamp": "18:45:47.311", "elapsed_s": 12, "frame": 300, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [622.6, 239.61], "vel": [0.0, 0.0], "rad": 20, "rot": 584.4}}
+{"timestamp": "18:45:49.239", "elapsed_s": 14, "frame": 360, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [493.5, 207.02], "vel": [0.0, 0.0], "rad": 20, "rot": 827.4}}
+{"timestamp": "18:45:51.170", "elapsed_s": 16, "frame": 420, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [531.65, 182.79], "vel": [0.0, 0.0], "rad": 20, "rot": 1107.0}}
