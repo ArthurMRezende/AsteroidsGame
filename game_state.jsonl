@@ -1,16 +1,9 @@
-{"timestamp": "18:46:45.170", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720]}
-{"timestamp": "18:46:47.099", "elapsed_s": 3, "frame": 120, "screen_size": [1280, 720]}
-{"timestamp": "18:46:49.028", "elapsed_s": 5, "frame": 180, "screen_size": [1280, 720]}
-{"timestamp": "18:46:50.958", "elapsed_s": 7, "frame": 240, "screen_size": [1280, 720]}
-{"timestamp": "18:46:52.890", "elapsed_s": 9, "frame": 300, "screen_size": [1280, 720]}
-{"timestamp": "18:46:54.816", "elapsed_s": 11, "frame": 360, "screen_size": [1280, 720]}
-{"timestamp": "18:46:56.745", "elapsed_s": 13, "frame": 420, "screen_size": [1280, 720]}
-{"timestamp": "18:46:58.671", "elapsed_s": 15, "frame": 480, "screen_size": [1280, 720]}
-{"timestamp": "18:47:01.492", "elapsed_s": 18, "frame": 540, "screen_size": [1280, 720]}
-{"timestamp": "18:47:03.421", "elapsed_s": 20, "frame": 600, "screen_size": [1280, 720]}
-{"timestamp": "18:47:05.351", "elapsed_s": 22, "frame": 660, "screen_size": [1280, 720]}
-{"timestamp": "18:47:07.281", "elapsed_s": 24, "frame": 720, "screen_size": [1280, 720]}
-{"timestamp": "18:47:09.212", "elapsed_s": 25, "frame": 780, "screen_size": [1280, 720]}
-{"timestamp": "18:47:11.144", "elapsed_s": 27, "frame": 840, "screen_size": [1280, 720]}
-{"timestamp": "18:47:13.073", "elapsed_s": 29, "frame": 900, "screen_size": [1280, 720]}
-{"timestamp": "18:47:15.005", "elapsed_s": 31, "frame": 960, "screen_size": [1280, 720]}
+{"timestamp": "18:01:04.637", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "18:01:09.310", "elapsed_s": 6, "frame": 120, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "18:01:11.239", "elapsed_s": 8, "frame": 180, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "18:01:13.167", "elapsed_s": 10, "frame": 240, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "18:01:15.094", "elapsed_s": 12, "frame": 300, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "18:01:17.025", "elapsed_s": 14, "frame": 360, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "18:01:18.953", "elapsed_s": 16, "frame": 420, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "18:01:20.883", "elapsed_s": 18, "frame": 480, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "18:01:22.807", "elapsed_s": 20, "frame": 540, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
